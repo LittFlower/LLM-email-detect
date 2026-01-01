@@ -1,0 +1,74 @@
+From: "Accounts Receivable" <billing@accounts-payable-secure.com>
+To: finance-team@example.com
+Subject: FINAL NOTICE: Overdue Invoice #78421 - Immediate Payment Required
+Date: Wed, 13 Mar 2024 08:17:03 -0500
+Message-ID: <20240313-invoice-78421@accounts-payable-secure.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed;
+ boundary="----=_Part_921_2039482013.1710339423"
+
+------=_Part_921_2039482013.1710339423
+Content-Type: multipart/alternative;
+ boundary="----=_Part_922_2039482013.1710339423"
+
+------=_Part_922_2039482013.1710339423
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+Dear Customer,
+
+Our records indicate Invoice #78421 (USD 12,480.00) remains unpaid past its due date.
+To avoid late fees and service interruption, please review the attached invoice and
+submit payment within 12 hours.
+
+Download the invoice and confirm payment:
+http://billing-secure-payments.com/download?id=78421&token=paynow
+
+Failure to comply will trigger automatic suspension of your account.
+
+Thank you,
+Accounts Receivable
+billing@accounts-payable-secure.com
++1 (800) 555-9182
+
+------=_Part_922_2039482013.1710339423
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+<html>
+  <body style="font-family: Arial, sans-serif; color: #222;">
+    <p>Dear Customer,</p>
+    <p>
+      Our records indicate <strong>Invoice #78421</strong> (USD 12,480.00) remains unpaid past its due date.
+      To avoid late fees and service interruption, please review the attached invoice and submit payment within
+      <span style="color:#b71c1c;font-weight:bold;">12 hours</span>.
+    </p>
+    <p>
+      <a href="http://billing-secure-payments.com/download?id=78421&token=paynow"
+         style="background:#d32f2f;color:#fff;padding:10px 14px;text-decoration:none;border-radius:4px;">
+        Download Invoice &amp; Pay Now
+      </a>
+    </p>
+    <p style="margin-top:16px;">
+      Failure to comply will trigger automatic suspension of your account.
+    </p>
+    <p>Thank you,<br/>Accounts Receivable<br/>
+       <a href="mailto:billing@accounts-payable-secure.com">billing@accounts-payable-secure.com</a><br/>
+       +1 (800) 555-9182
+    </p>
+    <!-- Hidden pixel -->
+    <img src="http://cdn.billing-secure-payments.com/pixel.gif?acct=78421" width="1" height="1" style="display:none;" />
+  </body>
+</html>
+
+------=_Part_922_2039482013.1710339423--
+
+------=_Part_921_2039482013.1710339423
+Content-Type: application/zip; name="Invoice_78421_PDF.zip"
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Invoice_78421_PDF.zip"
+
+UEsDBBQACAAIAAAAAAAAAAAAAAAAAAAAAAAAJAAAASW52b2ljZV8xMjM0NF9QREYuemlwUEsBAhQA
+FAAIAAgAAAAAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAAAAAAAAAEludm9pY2VfMTIzNDRfUERGLnppcFBL
+BQYAAAAAAQABADYAAAAzAAAAAAA=
+------=_Part_921_2039482013.1710339423--

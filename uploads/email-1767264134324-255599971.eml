@@ -1,0 +1,80 @@
+From: "Tech Digest Weekly" <news@techdigest.example.com>
+To: subscriber@example.com
+Subject: Tech Digest Weekly – AI chips, Rust adoption, and security patches
+Date: Thu, 11 Apr 2024 07:45:22 +0000
+Message-ID: <20240411-techdigest@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="----=_Part_512_28491234.1712811922"
+
+------=_Part_512_28491234.1712811922
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+Hi there,
+
+Here’s your Tech Digest Weekly:
+
+1) AI Hardware: Both AMD and NVIDIA previewed next-gen AI accelerators with higher TOPS/W.
+2) Rust in Production: More teams are moving critical services to Rust for safety and performance.
+3) Security Patches: April updates from Microsoft and Apple fix actively exploited bugs—patch soon.
+4) Tools: New release of VS Code includes better inline profiling for JS/TS.
+
+Read the full stories:
+- AI accelerators roundup: https://www.techdigest.example.com/ai-accelerators-apr2024
+- Rust migration case study: https://www.techdigest.example.com/rust-migration-sre
+- Patch Tuesday notes: https://www.techdigest.example.com/patch-tuesday-apr
+- VS Code updates: https://www.techdigest.example.com/vscode-1-88
+
+Events:
+- Webinar: “Building safer services with Rust” – Apr 18, 10:00–11:00 UTC
+  Register: https://www.techdigest.example.com/webinars/rust-safety
+- Conference: CloudSec Summit – CFP closes May 5
+
+You are receiving this email because you subscribed to Tech Digest Weekly.
+Manage preferences: https://www.techdigest.example.com/preferences
+Unsubscribe: https://www.techdigest.example.com/unsubscribe
+
+Thanks for reading,
+Tech Digest Editorial Team
+
+------=_Part_512_28491234.1712811922
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+<html>
+  <body style="font-family: Arial, sans-serif; color:#222;">
+    <p>Hi there,</p>
+
+    <p>Here’s your <strong>Tech Digest Weekly</strong>:</p>
+    <ol>
+      <li><strong>AI Hardware:</strong> Both AMD and NVIDIA previewed next-gen AI accelerators with higher TOPS/W.</li>
+      <li><strong>Rust in Production:</strong> More teams are moving critical services to Rust for safety and performance.</li>
+      <li><strong>Security Patches:</strong> April updates from Microsoft and Apple fix actively exploited bugs—patch soon.</li>
+      <li><strong>Tools:</strong> New release of VS Code includes better inline profiling for JS/TS.</li>
+    </ol>
+
+    <p><strong>Read the full stories:</strong><br/>
+      <a href="https://www.techdigest.example.com/ai-accelerators-apr2024">AI accelerators roundup</a><br/>
+      <a href="https://www.techdigest.example.com/rust-migration-sre">Rust migration case study</a><br/>
+      <a href="https://www.techdigest.example.com/patch-tuesday-apr">Patch Tuesday notes</a><br/>
+      <a href="https://www.techdigest.example.com/vscode-1-88">VS Code updates</a>
+    </p>
+
+    <p><strong>Events:</strong><br/>
+      Webinar: “Building safer services with Rust” – Apr 18, 10:00–11:00 UTC<br/>
+      Register: <a href="https://www.techdigest.example.com/webinars/rust-safety">webinar link</a><br/>
+      Conference: CloudSec Summit – CFP closes May 5
+    </p>
+
+    <p style="font-size:12px; color:#666;">
+      You are receiving this email because you subscribed to Tech Digest Weekly.<br/>
+      Manage preferences: <a href="https://www.techdigest.example.com/preferences">preferences center</a><br/>
+      Unsubscribe: <a href="https://www.techdigest.example.com/unsubscribe">unsubscribe</a>
+    </p>
+
+    <p>Thanks for reading,<br/>Tech Digest Editorial Team</p>
+  </body>
+</html>
+
+------=_Part_512_28491234.1712811922--

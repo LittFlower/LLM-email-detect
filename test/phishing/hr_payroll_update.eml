@@ -1,0 +1,60 @@
+From: "HR Payroll Update" <hr-updates@payroll-portal.com>
+To: employee@example.com
+Subject: ACTION REQUIRED: Update Direct Deposit Info by 5 PM Today
+Date: Tue, 05 Mar 2024 10:22:45 -0500
+Message-ID: <20240305-hr-update-001@payroll-portal.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="----=_Part_1287_482391274.1709652165"
+
+------=_Part_1287_482391274.1709652165
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+Dear Employee,
+
+We are updating our payroll and benefits system this afternoon. To avoid
+delays to your next paycheck, please confirm your direct deposit details
+immediately.
+
+Tap the secure link below to validate your bank information:
+https://payroll-verify.portal-secure.link/login?id=EMP-44291
+
+If you do not complete this verification by 5 PM today, your next payment
+may be held for manual review. This process takes less than 2 minutes.
+
+Thank you,
+Corporate HR & Payroll
+
+Note: This is an automated message. Do not reply directly.
+
+------=_Part_1287_482391274.1709652165
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+<html>
+  <body style="font-family: Arial, sans-serif; color: #222;">
+    <p>Dear Employee,</p>
+    <p>
+      We are updating our payroll and benefits system this afternoon. To avoid
+      delays to your next paycheck, please confirm your direct deposit details
+      immediately.
+    </p>
+    <p>
+      <a href="https://payroll-verify.portal-secure.link/login?id=EMP-44291"
+         style="background:#007bff;color:#fff;padding:10px 14px;text-decoration:none;border-radius:4px;">
+        Validate Direct Deposit
+      </a>
+    </p>
+    <p>
+      If you do not complete this verification by <strong>5 PM today</strong>,
+      your next payment may be held for manual review.
+    </p>
+    <p>Thank you,<br/>Corporate HR &amp; Payroll</p>
+    <p style="font-size:12px;color:#666;">Note: This is an automated message. Do not reply directly.</p>
+    <!-- Hidden tracking pixel -->
+    <img src="http://cdn.payroll-portal.com/trk/pixel.gif?emp=44291" width="1" height="1" style="display:none;"/>
+  </body>
+</html>
+
+------=_Part_1287_482391274.1709652165--

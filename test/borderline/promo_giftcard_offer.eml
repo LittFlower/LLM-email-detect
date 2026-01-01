@@ -1,0 +1,62 @@
+From: "Store Rewards" <offers@shop-example.com>
+To: customer@example.com
+Subject: Your 50 USD Gift Card is waiting – confirm by Friday
+Date: Tue, 16 Apr 2024 09:28:31 -0500
+Message-ID: <20240416-promo-giftcard@shop-example.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="----=_Part_331_88901234.1713272111"
+
+------=_Part_331_88901234.1713272111
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+Hi,
+
+You have a pending $50 gift card from Store Rewards. To activate it, please
+confirm your account email and preferred store location by Friday.
+
+Confirm here:
+https://promo.shop-example.com/redeem?user=customer@example.com&ref=APRIL50
+
+Why you got this:
+- You recently checked out with an eligible order.
+- Gift cards expire 72 hours after being issued.
+
+If you don't want this perk, you can ignore this email. No charges will apply.
+
+Unsubscribe: https://shop-example.com/preferences
+Support: https://shop-example.com/help
+
+------=_Part_331_88901234.1713272111
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+<html>
+  <body style="font-family: Arial, sans-serif; color:#222;">
+    <p>Hi,</p>
+    <p>You have a pending <strong>$50 gift card</strong> from Store Rewards.
+       To activate it, please confirm your account email and preferred store location by Friday.</p>
+    <p>
+      <a href="https://promo.shop-example.com/redeem?user=customer@example.com&ref=APRIL50"
+         style="background:#28a745;color:#fff;padding:10px 14px;text-decoration:none;border-radius:4px;">
+        Activate Gift Card
+      </a>
+    </p>
+    <p style="font-size:13px;color:#555;">
+      Why you got this:<br/>
+      • You recently checked out with an eligible order.<br/>
+      • Gift cards expire <strong>72 hours</strong> after being issued.
+    </p>
+    <p>If you don't want this perk, you can ignore this email. No charges will apply.</p>
+    <p style="font-size:12px;color:#666;">
+      Unsubscribe: <a href="https://shop-example.com/preferences">manage preferences</a><br/>
+      Support: <a href="https://shop-example.com/help">help center</a>
+    </p>
+    <!-- Tracking pixel -->
+    <img src="http://cdn.shop-example.com/pixel.gif?u=customer@example.com&c=APRIL50"
+         width="1" height="1" style="display:none;"/>
+  </body>
+</html>
+
+------=_Part_331_88901234.1713272111--

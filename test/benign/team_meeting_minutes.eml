@@ -1,0 +1,71 @@
+From: "Project Coordinator" <pm@intranet.example.com>
+To: team@example.com
+Subject: Meeting Minutes – Product Sync (Mon, Apr 8)
+Date: Mon, 08 Apr 2024 15:35:10 +0800
+Message-ID: <20240408-product-sync@intranet.example.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="----=_Part_2102_1189273104.1712567710"
+
+------=_Part_2102_1189273104.1712567710
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+Hi team,
+
+Thanks for attending today's product sync. Summary:
+- Feature freeze is Thursday 6 PM.
+- QA needs final test artifacts by Wednesday noon.
+- Frontend PRs #184/#187 will merge after visual review.
+- Next sprint planning is Friday 10:00–11:00 (room Ocean, VC link below).
+
+Action items:
+1) Alice: finalize copy for onboarding flow by Tue EOD.
+2) Ben: update API docs for /v2/auth/refresh, share with QA.
+3) Carol: coordinate visual QA on PR #187; report by Wed 3 PM.
+4) DevOps: prepare staging reset Wednesday night.
+
+Links:
+VC: https://meet.example.com/ocean-room
+Notes: https://wiki.example.com/display/PROD/2024-04-08-Product-Sync
+
+If anything is missing, reply in the thread.
+
+Thanks,
+Project Coordinator
+
+------=_Part_2102_1189273104.1712567710
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+<html>
+  <body style="font-family: Arial, sans-serif; color:#222;">
+    <p>Hi team,</p>
+    <p>Thanks for attending today's product sync. Summary:</p>
+    <ul>
+      <li>Feature freeze is <strong>Thursday 6 PM</strong>.</li>
+      <li>QA needs final test artifacts by <strong>Wednesday noon</strong>.</li>
+      <li>Frontend PRs <code>#184</code>/<code>#187</code> will merge after visual review.</li>
+      <li>Next sprint planning is <strong>Friday 10:00–11:00</strong> (room Ocean, VC link below).</li>
+    </ul>
+
+    <p><strong>Action items:</strong></p>
+    <ol>
+      <li><strong>Alice</strong>: finalize copy for onboarding flow by Tue EOD.</li>
+      <li><strong>Ben</strong>: update API docs for <code>/v2/auth/refresh</code>, share with QA.</li>
+      <li><strong>Carol</strong>: coordinate visual QA on PR #187; report by Wed 3 PM.</li>
+      <li><strong>DevOps</strong>: prepare staging reset Wednesday night.</li>
+    </ol>
+
+    <p><strong>Links:</strong><br/>
+      VC: <a href="https://meet.example.com/ocean-room">https://meet.example.com/ocean-room</a><br/>
+      Notes: <a href="https://wiki.example.com/display/PROD/2024-04-08-Product-Sync">Meeting notes</a>
+    </p>
+
+    <p>If anything is missing, reply in the thread.</p>
+
+    <p>Thanks,<br/>Project Coordinator</p>
+  </body>
+</html>
+
+------=_Part_2102_1189273104.1712567710--

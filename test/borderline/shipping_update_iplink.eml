@@ -1,0 +1,52 @@
+From: "Logistics Update" <notify@shipment-tracker.com>
+To: customer@example.com
+Subject: Shipping update: action needed to confirm delivery address
+Date: Fri, 19 Apr 2024 11:42:08 -0500
+Message-ID: <20240419-ship-update@shipment-tracker.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="----=_Part_611_88901234.1713538928"
+
+------=_Part_611_88901234.1713538928
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+Hi,
+
+Your package is scheduled for delivery, but we could not validate your address.
+Please confirm your delivery details to avoid return-to-sender.
+
+Tracking: http://203.0.113.42/track?ref=PKG-902144
+(If the link does not open, copy/paste into your browser.)
+
+If unconfirmed by 6 PM today, delivery may be delayed.
+
+Thanks,
+Shipping Support
+notify@shipment-tracker.com
+
+------=_Part_611_88901234.1713538928
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+<html>
+  <body style="font-family: Arial, sans-serif; color:#222;">
+    <p>Hi,</p>
+    <p>Your package is scheduled for delivery, but we could not validate your address.<br/>
+       Please confirm your delivery details to avoid return-to-sender.</p>
+    <p>
+      <a href="http://203.0.113.42/track?ref=PKG-902144"
+         style="background:#f57c00;color:#fff;padding:10px 14px;text-decoration:none;border-radius:4px;">
+        Confirm Delivery
+      </a>
+    </p>
+    <p style="font-size:13px;color:#555;">
+      If unconfirmed by <strong>6 PM today</strong>, delivery may be delayed.
+    </p>
+    <p>Thanks,<br/>Shipping Support<br/><a href="mailto:notify@shipment-tracker.com">notify@shipment-tracker.com</a></p>
+    <!-- Tracking pixel -->
+    <img src="http://203.0.113.42/pixel.gif?ref=PKG-902144" width="1" height="1" style="display:none;"/>
+  </body>
+</html>
+
+------=_Part_611_88901234.1713538928--
